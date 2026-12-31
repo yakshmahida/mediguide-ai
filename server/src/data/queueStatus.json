@@ -1,0 +1,28 @@
+{
+  "lastUpdated": "LIVE_SIMULATED",
+  "departments": {
+    "registration": { "currentWait": 18, "peopleInQueue": 12, "status": "moderate", "countersOpen": 4 },
+    "cardiology": { "currentWait": 32, "peopleInQueue": 8, "status": "busy", "countersOpen": 2 },
+    "radiology": { "currentWait": 12, "peopleInQueue": 6, "status": "low", "countersOpen": 3 },
+    "pathology": { "currentWait": 8, "peopleInQueue": 5, "status": "low", "countersOpen": 5 },
+    "pharmacy": { "currentWait": 8, "peopleInQueue": 10, "status": "low", "countersOpen": 3 },
+    "billing": { "currentWait": 22, "peopleInQueue": 14, "status": "moderate", "countersOpen": 2 },
+    "general_medicine": { "currentWait": 45, "peopleInQueue": 22, "status": "very_busy", "countersOpen": 4 },
+    "orthopedics": { "currentWait": 25, "peopleInQueue": 7, "status": "moderate", "countersOpen": 2 },
+    "neurology": { "currentWait": 40, "peopleInQueue": 9, "status": "busy", "countersOpen": 1 },
+    "gynecology": { "currentWait": 35, "peopleInQueue": 8, "status": "busy", "countersOpen": 2 },
+    "pediatrics": { "currentWait": 20, "peopleInQueue": 11, "status": "moderate", "countersOpen": 3 },
+    "dermatology": { "currentWait": 30, "peopleInQueue": 6, "status": "moderate", "countersOpen": 1 },
+    "ent": { "currentWait": 15, "peopleInQueue": 4, "status": "low", "countersOpen": 2 },
+    "oncology": { "currentWait": 20, "peopleInQueue": 5, "status": "moderate", "countersOpen": 2 },
+    "emergency": { "currentWait": 0, "peopleInQueue": 0, "status": "immediate", "countersOpen": 10 }
+  },
+  "services": {
+    "mri": { "currentWait": 45, "slotsToday": 3, "nextAvailable": "3:30 PM" },
+    "ct_scan": { "currentWait": 30, "slotsToday": 5, "nextAvailable": "2:00 PM" },
+    "ecg": { "currentWait": 20, "slotsToday": 12, "nextAvailable": "Now" },
+    "blood_test": { "currentWait": 8, "slotsToday": 50, "nextAvailable": "Now" },
+    "xray": { "currentWait": 12, "slotsToday": 20, "nextAvailable": "Now" },
+    "ultrasound": { "currentWait": 25, "slotsToday": 8, "nextAvailable": "2:30 PM" }
+  }
+}

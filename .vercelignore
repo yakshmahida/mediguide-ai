@@ -1,0 +1,9 @@
+.git
+.github
+node_modules
+.DS_Store
+*.log
+scratch/
+.env*
+server/.env*
+client/.env*

@@ -1,0 +1,922 @@
+[
+  {
+    "id": "aud_fef082ea",
+    "userId": "usr_admin_001",
+    "userName": "Hospital Admin",
+    "userRole": "admin",
+    "action": "PATIENT_PROFILE_VIEWED",
+    "patientId": "NC-2026-00101",
+    "details": "Accessed clinical profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-11T16:55:01.875Z"
+  },
+  {
+    "id": "aud_910529c8",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_VITALS_RECORDED",
+    "patientId": "NC-2026-00101",
+    "details": "Clinical vitals recorded: Height 178cm, Weight 74kg, BMI 23.4 (Normal), BP 122/80 mmHg",
+    "timestamp": "2026-11-11T16:55:01.872Z"
+  },
+  {
+    "id": "aud_492f33f3",
+    "userId": "usr_pat_001",
+    "userName": "Rahul Sharma",
+    "userRole": "patient",
+    "action": "PATIENT_UPDATED",
+    "patientId": "NC-2026-00101",
+    "details": "Updated profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-11T16:55:01.859Z"
+  },
+  {
+    "id": "aud_3a37a668",
+    "userId": "usr_admin_001",
+    "userName": "Hospital Admin",
+    "userRole": "admin",
+    "action": "PATIENT_PROFILE_VIEWED",
+    "patientId": "NC-2026-00101",
+    "details": "Accessed clinical profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-06T19:46:44.596Z"
+  },
+  {
+    "id": "aud_49eeb71a",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_VITALS_RECORDED",
+    "patientId": "NC-2026-00101",
+    "details": "Clinical vitals recorded: Height 178cm, Weight 74kg, BMI 23.4 (Normal), BP 122/80 mmHg",
+    "timestamp": "2026-11-06T19:46:44.593Z"
+  },
+  {
+    "id": "aud_883c8912",
+    "userId": "usr_pat_001",
+    "userName": "Rahul Sharma",
+    "userRole": "patient",
+    "action": "PATIENT_UPDATED",
+    "patientId": "NC-2026-00101",
+    "details": "Updated profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-06T19:46:44.585Z"
+  },
+  {
+    "id": "aud_b937aced",
+    "userId": "usr_admin_001",
+    "userName": "Hospital Admin",
+    "userRole": "admin",
+    "action": "PATIENT_PROFILE_VIEWED",
+    "patientId": "NC-2026-00116",
+    "details": "Accessed clinical profile for Arjun Nambiar (NC-2026-00116)",
+    "timestamp": "2026-11-06T19:46:40.502Z"
+  },
+  {
+    "id": "aud_3a08da3f",
+    "userId": "usr_admin_001",
+    "userName": "Hospital Admin",
+    "userRole": "admin",
+    "action": "PATIENT_CREATED",
+    "patientId": "NC-2026-00116",
+    "details": "New patient registered: Arjun Nambiar (NC-2026-00116) in Cardiology",
+    "timestamp": "2026-11-06T19:46:40.502Z"
+  },
+  {
+    "id": "aud_6064979d",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_VITALS_RECORDED",
+    "patientId": "NC-2026-00101",
+    "details": "Clinical vitals recorded: Height 175cm, Weight 70kg, BMI 22.9 (Normal), BP 122/78 mmHg",
+    "timestamp": "2026-11-06T19:44:54.468Z"
+  },
+  {
+    "id": "aud_970d1a0c",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_UPDATED",
+    "patientId": "NC-2026-00101",
+    "details": "Updated profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-06T19:44:54.466Z"
+  },
+  {
+    "id": "aud_1ead283e",
+    "userId": "usr_pat_001",
+    "userName": "Rahul Sharma",
+    "userRole": "patient",
+    "action": "PATIENT_UPDATED",
+    "patientId": "NC-2026-00101",
+    "details": "Updated profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-06T19:44:54.465Z"
+  },
+  {
+    "id": "aud_b04da978",
+    "userId": "usr_pat_001",
+    "userName": "Rahul Sharma",
+    "userRole": "patient",
+    "action": "PATIENT_UPDATED",
+    "patientId": "NC-2026-00101",
+    "details": "Updated profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-06T19:44:54.464Z"
+  },
+  {
+    "id": "aud_37112e71",
+    "userId": "usr_admin_001",
+    "userName": "Hospital Admin",
+    "userRole": "admin",
+    "action": "PATIENT_PROFILE_VIEWED",
+    "patientId": "NC-2026-00115",
+    "details": "Accessed clinical profile for Kavita Chawla (NC-2026-00115)",
+    "timestamp": "2026-11-06T19:44:54.463Z"
+  },
+  {
+    "id": "aud_928ff17c",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_PROFILE_VIEWED",
+    "patientId": "NC-2026-00101",
+    "details": "Accessed clinical profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-06T19:44:54.462Z"
+  },
+  {
+    "id": "aud_d24af9ff",
+    "userId": "usr_admin_001",
+    "userName": "Hospital Admin",
+    "userRole": "admin",
+    "action": "PATIENT_CREATED",
+    "patientId": "NC-2026-00115",
+    "details": "New patient registered: Kavita Chawla (NC-2026-00115) in Orthopedics",
+    "timestamp": "2026-11-06T19:44:54.459Z"
+  },
+  {
+    "id": "aud_4b20b859",
+    "userId": "usr_admin_001",
+    "userName": "Hospital Admin",
+    "userRole": "admin",
+    "action": "PATIENT_PROFILE_VIEWED",
+    "patientId": "NC-2026-00101",
+    "details": "Accessed clinical profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-06T19:39:55.214Z"
+  },
+  {
+    "id": "aud_c2b1b7de",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_VITALS_RECORDED",
+    "patientId": "NC-2026-00101",
+    "details": "Clinical vitals recorded: Height 178cm, Weight 74kg, BMI 23.4 (Normal), BP 122/80 mmHg",
+    "timestamp": "2026-11-06T19:39:55.211Z"
+  },
+  {
+    "id": "aud_0372ff6a",
+    "userId": "usr_pat_001",
+    "userName": "Rahul Sharma",
+    "userRole": "patient",
+    "action": "PATIENT_UPDATED",
+    "patientId": "NC-2026-00101",
+    "details": "Updated profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-06T19:39:55.203Z"
+  },
+  {
+    "id": "aud_1ded15f7",
+    "userId": "usr_admin_001",
+    "userName": "Hospital Admin",
+    "userRole": "admin",
+    "action": "PATIENT_PROFILE_VIEWED",
+    "patientId": "NC-2026-00101",
+    "details": "Accessed clinical profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-06T19:37:22.035Z"
+  },
+  {
+    "id": "aud_5c990c60",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_VITALS_RECORDED",
+    "patientId": "NC-2026-00101",
+    "details": "Clinical vitals recorded: Height 178cm, Weight 74kg, BMI 23.4 (Normal), BP 122/80 mmHg",
+    "timestamp": "2026-11-06T19:37:22.032Z"
+  },
+  {
+    "id": "aud_a05aae48",
+    "userId": "usr_pat_001",
+    "userName": "Rahul Sharma",
+    "userRole": "patient",
+    "action": "PATIENT_UPDATED",
+    "patientId": "NC-2026-00101",
+    "details": "Updated profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-06T19:37:22.018Z"
+  },
+  {
+    "id": "aud_da084ec6",
+    "userId": "usr_admin_001",
+    "userName": "Hospital Admin",
+    "userRole": "admin",
+    "action": "PATIENT_PROFILE_VIEWED",
+    "patientId": "NC-2026-00114",
+    "details": "Accessed clinical profile for Arjun Nambiar (NC-2026-00114)",
+    "timestamp": "2026-11-06T19:37:14.676Z"
+  },
+  {
+    "id": "aud_416db050",
+    "userId": "usr_admin_001",
+    "userName": "Hospital Admin",
+    "userRole": "admin",
+    "action": "PATIENT_CREATED",
+    "patientId": "NC-2026-00114",
+    "details": "New patient registered: Arjun Nambiar (NC-2026-00114) in Cardiology",
+    "timestamp": "2026-11-06T19:37:14.675Z"
+  },
+  {
+    "id": "aud_197b5963",
+    "userId": "usr_admin_001",
+    "userName": "Hospital Admin",
+    "userRole": "admin",
+    "action": "PATIENT_PROFILE_VIEWED",
+    "patientId": "NC-2026-00101",
+    "details": "Accessed clinical profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-06T19:30:37.859Z"
+  },
+  {
+    "id": "aud_f5942842",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_VITALS_RECORDED",
+    "patientId": "NC-2026-00101",
+    "details": "Clinical vitals recorded: Height 178cm, Weight 74kg, BMI 23.4 (Normal), BP 122/80 mmHg",
+    "timestamp": "2026-11-06T19:30:37.856Z"
+  },
+  {
+    "id": "aud_510fad1c",
+    "userId": "usr_pat_001",
+    "userName": "Rahul Sharma",
+    "userRole": "patient",
+    "action": "PATIENT_UPDATED",
+    "patientId": "NC-2026-00101",
+    "details": "Updated profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-06T19:30:37.846Z"
+  },
+  {
+    "id": "aud_39e08ad9",
+    "userId": "usr_admin_001",
+    "userName": "Hospital Admin",
+    "userRole": "admin",
+    "action": "PATIENT_PROFILE_VIEWED",
+    "patientId": "NC-2026-00101",
+    "details": "Accessed clinical profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-06T19:30:03.669Z"
+  },
+  {
+    "id": "aud_7ce73661",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_VITALS_RECORDED",
+    "patientId": "NC-2026-00101",
+    "details": "Clinical vitals recorded: Height 178cm, Weight 74kg, BMI 23.4 (Normal), BP 122/80 mmHg",
+    "timestamp": "2026-11-06T19:30:03.665Z"
+  },
+  {
+    "id": "aud_641bf618",
+    "userId": "usr_pat_001",
+    "userName": "Rahul Sharma",
+    "userRole": "patient",
+    "action": "PATIENT_UPDATED",
+    "patientId": "NC-2026-00101",
+    "details": "Updated profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-06T19:30:03.651Z"
+  },
+  {
+    "id": "aud_cc049ec8",
+    "userId": "usr_admin_001",
+    "userName": "Hospital Admin",
+    "userRole": "admin",
+    "action": "PATIENT_PROFILE_VIEWED",
+    "patientId": "NC-2026-00101",
+    "details": "Accessed clinical profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-06T19:27:22.496Z"
+  },
+  {
+    "id": "aud_7584514f",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_VITALS_RECORDED",
+    "patientId": "NC-2026-00101",
+    "details": "Clinical vitals recorded: Height 178cm, Weight 74kg, BMI 23.4 (Normal), BP 122/80 mmHg",
+    "timestamp": "2026-11-06T19:27:22.493Z"
+  },
+  {
+    "id": "aud_9d7597d1",
+    "userId": "usr_pat_001",
+    "userName": "Rahul Sharma",
+    "userRole": "patient",
+    "action": "PATIENT_UPDATED",
+    "patientId": "NC-2026-00101",
+    "details": "Updated profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-06T19:27:22.478Z"
+  },
+  {
+    "id": "aud_f025bee0",
+    "userId": "usr_admin_001",
+    "userName": "Hospital Admin",
+    "userRole": "admin",
+    "action": "PATIENT_PROFILE_VIEWED",
+    "patientId": "NC-2026-00113",
+    "details": "Accessed clinical profile for Arjun Nambiar (NC-2026-00113)",
+    "timestamp": "2026-11-06T19:24:07.413Z"
+  },
+  {
+    "id": "aud_bca676ae",
+    "userId": "usr_admin_001",
+    "userName": "Hospital Admin",
+    "userRole": "admin",
+    "action": "PATIENT_CREATED",
+    "patientId": "NC-2026-00113",
+    "details": "New patient registered: Arjun Nambiar (NC-2026-00113) in Cardiology",
+    "timestamp": "2026-11-06T19:24:07.412Z"
+  },
+  {
+    "id": "aud_9ed2d5ab",
+    "userId": "usr_admin_001",
+    "userName": "Hospital Admin",
+    "userRole": "admin",
+    "action": "PATIENT_PROFILE_VIEWED",
+    "patientId": "NC-2026-00112",
+    "details": "Accessed clinical profile for Arjun Nambiar (NC-2026-00112)",
+    "timestamp": "2026-11-06T19:23:10.437Z"
+  },
+  {
+    "id": "aud_fa79aaf9",
+    "userId": "usr_admin_001",
+    "userName": "Hospital Admin",
+    "userRole": "admin",
+    "action": "PATIENT_CREATED",
+    "patientId": "NC-2026-00112",
+    "details": "New patient registered: Arjun Nambiar (NC-2026-00112) in Cardiology",
+    "timestamp": "2026-11-06T19:23:10.436Z"
+  },
+  {
+    "id": "aud_afa019d1",
+    "userId": "usr_admin_001",
+    "userName": "Hospital Admin",
+    "userRole": "admin",
+    "action": "PATIENT_PROFILE_VIEWED",
+    "patientId": "NC-2026-00111",
+    "details": "Accessed clinical profile for Arjun Nambiar (NC-2026-00111)",
+    "timestamp": "2026-11-06T19:22:30.380Z"
+  },
+  {
+    "id": "aud_8f9d2365",
+    "userId": "usr_admin_001",
+    "userName": "Hospital Admin",
+    "userRole": "admin",
+    "action": "PATIENT_CREATED",
+    "patientId": "NC-2026-00111",
+    "details": "New patient registered: Arjun Nambiar (NC-2026-00111) in Cardiology",
+    "timestamp": "2026-11-06T19:22:30.379Z"
+  },
+  {
+    "id": "aud_2835a2f4",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_VITALS_RECORDED",
+    "patientId": "NC-2026-00101",
+    "details": "Clinical vitals recorded: Height 175cm, Weight 70kg, BMI 22.9 (Normal), BP 122/78 mmHg",
+    "timestamp": "2026-11-06T18:57:34.608Z"
+  },
+  {
+    "id": "aud_3490e189",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_UPDATED",
+    "patientId": "NC-2026-00101",
+    "details": "Updated profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-06T18:57:34.606Z"
+  },
+  {
+    "id": "aud_2d3484a3",
+    "userId": "usr_pat_001",
+    "userName": "Rahul Sharma",
+    "userRole": "patient",
+    "action": "PATIENT_UPDATED",
+    "patientId": "NC-2026-00101",
+    "details": "Updated profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-06T18:57:34.604Z"
+  },
+  {
+    "id": "aud_008e857e",
+    "userId": "usr_pat_001",
+    "userName": "Rahul Sharma",
+    "userRole": "patient",
+    "action": "PATIENT_UPDATED",
+    "patientId": "NC-2026-00101",
+    "details": "Updated profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-06T18:57:34.603Z"
+  },
+  {
+    "id": "aud_434a5a55",
+    "userId": "usr_admin_001",
+    "userName": "Hospital Admin",
+    "userRole": "admin",
+    "action": "PATIENT_PROFILE_VIEWED",
+    "patientId": "NC-2026-00110",
+    "details": "Accessed clinical profile for Kavita Chawla (NC-2026-00110)",
+    "timestamp": "2026-11-06T18:57:34.603Z"
+  },
+  {
+    "id": "aud_23a04f2b",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_PROFILE_VIEWED",
+    "patientId": "NC-2026-00101",
+    "details": "Accessed clinical profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-06T18:57:34.601Z"
+  },
+  {
+    "id": "aud_a6f587ec",
+    "userId": "usr_admin_001",
+    "userName": "Hospital Admin",
+    "userRole": "admin",
+    "action": "PATIENT_CREATED",
+    "patientId": "NC-2026-00110",
+    "details": "New patient registered: Kavita Chawla (NC-2026-00110) in Orthopedics",
+    "timestamp": "2026-11-06T18:57:34.597Z"
+  },
+  {
+    "id": "aud_f575bb52",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_VITALS_RECORDED",
+    "patientId": "NC-2026-00101",
+    "details": "Clinical vitals recorded: Height 175cm, Weight 70kg, BMI 22.9 (Normal), BP 122/78 mmHg",
+    "timestamp": "2026-11-06T18:36:38.614Z"
+  },
+  {
+    "id": "aud_e357153a",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_UPDATED",
+    "patientId": "NC-2026-00101",
+    "details": "Updated profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-06T18:36:38.612Z"
+  },
+  {
+    "id": "aud_1d282b9a",
+    "userId": "usr_pat_001",
+    "userName": "Rahul Sharma",
+    "userRole": "patient",
+    "action": "PATIENT_UPDATED",
+    "patientId": "NC-2026-00101",
+    "details": "Updated profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-06T18:36:38.611Z"
+  },
+  {
+    "id": "aud_281fed18",
+    "userId": "usr_pat_001",
+    "userName": "Rahul Sharma",
+    "userRole": "patient",
+    "action": "PATIENT_UPDATED",
+    "patientId": "NC-2026-00101",
+    "details": "Updated profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-06T18:36:38.610Z"
+  },
+  {
+    "id": "aud_4cd371d1",
+    "userId": "usr_admin_001",
+    "userName": "Hospital Admin",
+    "userRole": "admin",
+    "action": "PATIENT_PROFILE_VIEWED",
+    "patientId": "NC-2026-00109",
+    "details": "Accessed clinical profile for Kavita Chawla (NC-2026-00109)",
+    "timestamp": "2026-11-06T18:36:38.609Z"
+  },
+  {
+    "id": "aud_fc396867",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_PROFILE_VIEWED",
+    "patientId": "NC-2026-00101",
+    "details": "Accessed clinical profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-06T18:36:38.608Z"
+  },
+  {
+    "id": "aud_8e9b8c40",
+    "userId": "usr_admin_001",
+    "userName": "Hospital Admin",
+    "userRole": "admin",
+    "action": "PATIENT_CREATED",
+    "patientId": "NC-2026-00109",
+    "details": "New patient registered: Kavita Chawla (NC-2026-00109) in Orthopedics",
+    "timestamp": "2026-11-06T18:36:38.604Z"
+  },
+  {
+    "id": "aud_126b58ca",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_VITALS_RECORDED",
+    "patientId": "NC-2026-00101",
+    "details": "Clinical vitals recorded: Height 175cm, Weight 70kg, BMI 22.9 (Normal), BP 122/78 mmHg",
+    "timestamp": "2026-11-06T18:24:00.545Z"
+  },
+  {
+    "id": "aud_1acd8691",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_UPDATED",
+    "patientId": "NC-2026-00101",
+    "details": "Updated profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-06T18:24:00.543Z"
+  },
+  {
+    "id": "aud_f3c5025e",
+    "userId": "usr_pat_001",
+    "userName": "Rahul Sharma",
+    "userRole": "patient",
+    "action": "PATIENT_UPDATED",
+    "patientId": "NC-2026-00101",
+    "details": "Updated profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-06T18:24:00.542Z"
+  },
+  {
+    "id": "aud_935f6624",
+    "userId": "usr_pat_001",
+    "userName": "Rahul Sharma",
+    "userRole": "patient",
+    "action": "PATIENT_UPDATED",
+    "patientId": "NC-2026-00101",
+    "details": "Updated profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-06T18:24:00.541Z"
+  },
+  {
+    "id": "aud_04a41580",
+    "userId": "usr_admin_001",
+    "userName": "Hospital Admin",
+    "userRole": "admin",
+    "action": "PATIENT_PROFILE_VIEWED",
+    "patientId": "NC-2026-00108",
+    "details": "Accessed clinical profile for Kavita Chawla (NC-2026-00108)",
+    "timestamp": "2026-11-06T18:24:00.540Z"
+  },
+  {
+    "id": "aud_5ce03604",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_PROFILE_VIEWED",
+    "patientId": "NC-2026-00101",
+    "details": "Accessed clinical profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-06T18:24:00.539Z"
+  },
+  {
+    "id": "aud_d9289461",
+    "userId": "usr_admin_001",
+    "userName": "Hospital Admin",
+    "userRole": "admin",
+    "action": "PATIENT_CREATED",
+    "patientId": "NC-2026-00108",
+    "details": "New patient registered: Kavita Chawla (NC-2026-00108) in Orthopedics",
+    "timestamp": "2026-11-06T18:24:00.535Z"
+  },
+  {
+    "id": "aud_7435c4ec",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_VITALS_RECORDED",
+    "patientId": "NC-2026-00101",
+    "details": "Clinical vitals recorded: Height 175cm, Weight 70kg, BMI 22.9 (Normal), BP 120/80 mmHg",
+    "timestamp": "2026-11-06T18:23:33.824Z"
+  },
+  {
+    "id": "aud_e908e6d3",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_UPDATED",
+    "patientId": "NC-2026-00101",
+    "details": "Updated profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-06T18:23:33.823Z"
+  },
+  {
+    "id": "aud_6a1bbb2b",
+    "userId": "usr_pat_001",
+    "userName": "Rahul Sharma",
+    "userRole": "patient",
+    "action": "PATIENT_UPDATED",
+    "patientId": "NC-2026-00101",
+    "details": "Updated profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-06T18:23:33.821Z"
+  },
+  {
+    "id": "aud_6e9cd659",
+    "userId": "usr_pat_001",
+    "userName": "Rahul Sharma",
+    "userRole": "patient",
+    "action": "PATIENT_UPDATED",
+    "patientId": "NC-2026-00101",
+    "details": "Updated profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-06T18:23:33.820Z"
+  },
+  {
+    "id": "aud_bf48f414",
+    "userId": "usr_admin_001",
+    "userName": "Hospital Admin",
+    "userRole": "admin",
+    "action": "PATIENT_PROFILE_VIEWED",
+    "patientId": "NC-2026-00107",
+    "details": "Accessed clinical profile for Kavita Chawla (NC-2026-00107)",
+    "timestamp": "2026-11-06T18:23:33.819Z"
+  },
+  {
+    "id": "aud_1ffc91e4",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_PROFILE_VIEWED",
+    "patientId": "NC-2026-00101",
+    "details": "Accessed clinical profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-06T18:23:33.818Z"
+  },
+  {
+    "id": "aud_981fac06",
+    "userId": "usr_admin_001",
+    "userName": "Hospital Admin",
+    "userRole": "admin",
+    "action": "PATIENT_CREATED",
+    "patientId": "NC-2026-00107",
+    "details": "New patient registered: Kavita Chawla (NC-2026-00107) in Orthopedics",
+    "timestamp": "2026-11-06T18:23:33.815Z"
+  },
+  {
+    "id": "aud_580aa9fa",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_VITALS_RECORDED",
+    "patientId": "NC-2026-00101",
+    "details": "Clinical vitals recorded: Height 175cm, Weight 70kg, BMI 22.9 (Normal), BP 120/80 mmHg",
+    "timestamp": "2026-11-06T18:22:57.042Z"
+  },
+  {
+    "id": "aud_710996c2",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_UPDATED",
+    "patientId": "NC-2026-00101",
+    "details": "Updated profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-06T18:22:57.040Z"
+  },
+  {
+    "id": "aud_63726b2d",
+    "userId": "usr_pat_001",
+    "userName": "Rahul Sharma",
+    "userRole": "patient",
+    "action": "PATIENT_UPDATED",
+    "patientId": "NC-2026-00101",
+    "details": "Updated profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-06T18:22:57.038Z"
+  },
+  {
+    "id": "aud_2087b327",
+    "userId": "usr_pat_001",
+    "userName": "Rahul Sharma",
+    "userRole": "patient",
+    "action": "PATIENT_UPDATED",
+    "patientId": "NC-2026-00101",
+    "details": "Updated profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-06T18:22:57.037Z"
+  },
+  {
+    "id": "aud_0fb13712",
+    "userId": "usr_admin_001",
+    "userName": "Hospital Admin",
+    "userRole": "admin",
+    "action": "PATIENT_PROFILE_VIEWED",
+    "patientId": "NC-2026-00106",
+    "details": "Accessed clinical profile for Kavita Chawla (NC-2026-00106)",
+    "timestamp": "2026-11-06T18:22:57.037Z"
+  },
+  {
+    "id": "aud_6b8370e1",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_PROFILE_VIEWED",
+    "patientId": "NC-2026-00101",
+    "details": "Accessed clinical profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-11-06T18:22:57.035Z"
+  },
+  {
+    "id": "aud_b4187575",
+    "userId": "usr_admin_001",
+    "userName": "Hospital Admin",
+    "userRole": "admin",
+    "action": "PATIENT_CREATED",
+    "patientId": "NC-2026-00106",
+    "details": "New patient registered: Kavita Chawla (NC-2026-00106) in Orthopedics",
+    "timestamp": "2026-11-06T18:22:57.031Z"
+  },
+  {
+    "id": "aud_c183e3a3",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_VITALS_RECORDED",
+    "patientId": "NC-2026-00101",
+    "details": "Clinical vitals recorded: Height 175cm, Weight 72kg, BMI 23.5 (Normal), BP 120/80 mmHg",
+    "timestamp": "2026-10-22T20:07:08.305Z"
+  },
+  {
+    "id": "aud_e93aa7f1",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_VITALS_RECORDED",
+    "patientId": "NC-2026-00101",
+    "details": "Clinical vitals recorded: Height 175cm, Weight 72kg, BMI 23.5 (Normal), BP 120/80 mmHg",
+    "timestamp": "2026-10-22T19:54:12.151Z"
+  },
+  {
+    "id": "aud_eae9a6d5",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_VITALS_RECORDED",
+    "patientId": "NC-2026-00101",
+    "details": "Clinical vitals recorded: Height 175cm, Weight 72kg, BMI 23.5 (Normal), BP 120/80 mmHg",
+    "timestamp": "2026-10-22T19:47:30.866Z"
+  },
+  {
+    "id": "aud_98149d64",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_PROFILE_VIEWED",
+    "patientId": "NC-2026-00105",
+    "details": "Accessed clinical profile for Rohan Mehra (NC-2026-00105)",
+    "timestamp": "2026-10-22T19:17:41.274Z"
+  },
+  {
+    "id": "aud_cd7d2b2b",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_VITALS_RECORDED",
+    "patientId": "NC-2026-00101",
+    "details": "Clinical vitals recorded: Height 175cm, Weight 72kg, BMI 23.5 (Normal), BP 120/80 mmHg",
+    "timestamp": "2026-10-22T16:24:14.799Z"
+  },
+  {
+    "id": "aud_24a761c9",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_VITALS_RECORDED",
+    "patientId": "NC-2026-00101",
+    "details": "Clinical vitals recorded: Height 175cm, Weight 72kg, BMI 23.5 (Normal), BP 120/80 mmHg",
+    "timestamp": "2026-10-22T16:18:41.887Z"
+  },
+  {
+    "id": "aud_66aec1d4",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_VITALS_RECORDED",
+    "patientId": "NC-2026-00101",
+    "details": "Clinical vitals recorded: Height 175cm, Weight 72kg, BMI 23.5 (Normal), BP 120/80 mmHg",
+    "timestamp": "2026-09-14T15:57:16.895Z"
+  },
+  {
+    "id": "aud_0677ba1b",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_VITALS_RECORDED",
+    "patientId": "NC-2026-00101",
+    "details": "Clinical vitals recorded: Height 175cm, Weight 72kg, BMI 23.5 (Normal), BP 120/80 mmHg",
+    "timestamp": "2026-09-14T15:54:24.447Z"
+  },
+  {
+    "id": "aud_40475e23",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_VITALS_RECORDED",
+    "patientId": "NC-2026-00101",
+    "details": "Clinical vitals recorded: Height 175cm, Weight 72kg, BMI 23.5 (Normal), BP 120/80 mmHg",
+    "timestamp": "2026-09-11T15:29:54.604Z"
+  },
+  {
+    "id": "aud_49220ce3",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_VITALS_RECORDED",
+    "patientId": "NC-2026-00101",
+    "details": "Clinical vitals recorded: Height 175cm, Weight 72kg, BMI 23.5 (Normal), BP 120/80 mmHg",
+    "timestamp": "2026-08-31T16:12:52.530Z"
+  },
+  {
+    "id": "aud_192f17b8",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_VITALS_RECORDED",
+    "patientId": "NC-2026-00101",
+    "details": "Clinical vitals recorded: Height 175cm, Weight 90kg, BMI 29.4 (Overweight), BP 130/85 mmHg",
+    "timestamp": "2026-08-31T16:12:36.412Z"
+  },
+  {
+    "id": "aud_f78d7f99",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_VITALS_RECORDED",
+    "patientId": "NC-2026-00101",
+    "details": "Clinical vitals recorded: Height 175cm, Weight 55kg, BMI 18 (Underweight), BP 110/70 mmHg",
+    "timestamp": "2026-08-31T16:12:08.404Z"
+  },
+  {
+    "id": "aud_6928f322",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_VITALS_RECORDED",
+    "patientId": "NC-2026-00101",
+    "details": "Clinical vitals recorded: Height 175cm, Weight 72kg, BMI 23.5 (Normal), BP 120/80 mmHg",
+    "timestamp": "2026-08-31T16:11:35.740Z"
+  },
+  {
+    "id": "aud_d0174eb0",
+    "userId": "usr_admin_001",
+    "userName": "Hospital Admin",
+    "userRole": "admin",
+    "action": "PATIENT_UPDATED",
+    "patientId": "NC-2026-00105",
+    "details": "Updated demographics for Rohan Mehra (NC-2026-00105)",
+    "timestamp": "2026-08-31T15:07:07.517Z"
+  },
+  {
+    "id": "aud_4695b97b",
+    "userId": "usr_admin_001",
+    "userName": "Hospital Admin",
+    "userRole": "admin",
+    "action": "PATIENT_PROFILE_VIEWED",
+    "patientId": "NC-2026-00105",
+    "details": "Accessed clinical profile for Rohan Mehra (NC-2026-00105)",
+    "timestamp": "2026-08-31T15:06:53.165Z"
+  },
+  {
+    "id": "aud_56b8c234",
+    "userId": "usr_admin_001",
+    "userName": "Hospital Admin",
+    "userRole": "admin",
+    "action": "PATIENT_UPDATED",
+    "patientId": "NC-2026-00105",
+    "details": "Updated demographics for Rohan Mehra (NC-2026-00105)",
+    "timestamp": "2026-08-29T16:24:44.814Z"
+  },
+  {
+    "id": "aud_ea088f06",
+    "userId": "usr_doc_001",
+    "userName": "Dr. Suresh Kumar",
+    "userRole": "doctor",
+    "action": "PATIENT_PROFILE_VIEWED",
+    "patientId": "NC-2026-00101",
+    "details": "Accessed clinical profile for Rahul Sharma (NC-2026-00101)",
+    "timestamp": "2026-08-29T16:24:44.808Z"
+  },
+  {
+    "id": "aud_abd2b672",
+    "userId": "usr_admin_001",
+    "userName": "Hospital Admin",
+    "userRole": "admin",
+    "action": "PATIENT_CREATED",
+    "patientId": "NC-2026-00105",
+    "details": "New patient registered: Rohan Mehra (NC-2026-00105) in Cardiology",
+    "timestamp": "2026-08-29T16:24:44.805Z"
+  },
+  {
+    "id": "aud_init_001",
+    "userId": "usr_admin_001",
+    "userName": "Hospital Admin",
+    "userRole": "admin",
+    "action": "SYSTEM_INITIALIZED",
+    "patientId": "SYSTEM",
+    "details": "NovaCare Hospital Patient Management System initialized with RBAC compliance.",
+    "timestamp": "2026-08-20T10:00:00.000Z"
+  }
+]

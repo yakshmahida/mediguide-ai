@@ -1,0 +1,79 @@
+{
+  "main_entrance_to_registration": {
+    "from": "main_entrance",
+    "to": "registration",
+    "steps": [
+      { "location": "Main Entrance", "instruction": "Enter through the main entrance. Security check on left.", "type": "entrance", "estimatedTime": 1 },
+      { "location": "Registration Counter", "instruction": "Walk straight 50 metres. Registration counters are directly ahead on Ground Floor.", "type": "walk", "estimatedTime": 2 }
+    ],
+    "totalWalkTime": 3,
+    "accessibilityNotes": "Fully wheelchair accessible. Ramps available at main entrance."
+  },
+  "registration_to_radiology": {
+    "from": "registration",
+    "to": "radiology",
+    "steps": [
+      { "location": "Registration Counter (Ground Floor)", "instruction": "After registration, proceed towards Elevator B.", "type": "walk", "estimatedTime": 2 },
+      { "location": "Elevator B", "instruction": "Take Elevator B to 2nd Floor (Diagnostic Block).", "type": "elevator", "estimatedTime": 1 },
+      { "location": "2nd Floor - Diagnostic Block", "instruction": "Turn right after elevator. Follow blue 'Radiology' signs.", "type": "walk", "estimatedTime": 3 },
+      { "location": "Radiology Department - Counter R2", "instruction": "Report at Counter R2 with your prescription.", "type": "destination", "estimatedTime": 1 }
+    ],
+    "totalWalkTime": 7,
+    "accessibilityNotes": "Elevator B is wheelchair accessible."
+  },
+  "registration_to_cardiology": {
+    "from": "registration",
+    "to": "cardiology",
+    "steps": [
+      { "location": "Registration Counter (Ground Floor)", "instruction": "After registration, proceed towards Elevator B.", "type": "walk", "estimatedTime": 2 },
+      { "location": "Elevator B", "instruction": "Take Elevator B to 3rd Floor (Main Block, East Wing).", "type": "elevator", "estimatedTime": 1 },
+      { "location": "3rd Floor - Main Block", "instruction": "Turn right after elevator. Follow red 'Cardiology' signs.", "type": "walk", "estimatedTime": 3 },
+      { "location": "Cardiology Department - Counter C3", "instruction": "Report at Counter C3. Show your registration slip and prescription.", "type": "destination", "estimatedTime": 1 }
+    ],
+    "totalWalkTime": 7,
+    "accessibilityNotes": "Elevator B is wheelchair accessible."
+  },
+  "registration_to_pathology": {
+    "from": "registration",
+    "to": "pathology",
+    "steps": [
+      { "location": "Registration Counter (Ground Floor)", "instruction": "Lab/Pathology is in the adjacent Diagnostic Block on Ground Floor.", "type": "walk", "estimatedTime": 1 },
+      { "location": "Diagnostic Block Ground Floor", "instruction": "Exit registration area and turn right towards Diagnostic Block.", "type": "walk", "estimatedTime": 2 },
+      { "location": "Pathology & Laboratory - Counter L1", "instruction": "Report at Counter L1. Sample collection counters L1-A and L1-B.", "type": "destination", "estimatedTime": 1 }
+    ],
+    "totalWalkTime": 4,
+    "accessibilityNotes": "Fully accessible on Ground Floor."
+  },
+  "registration_to_pharmacy": {
+    "from": "registration",
+    "to": "pharmacy",
+    "steps": [
+      { "location": "Registration Area (Ground Floor)", "instruction": "Pharmacy is located at the far end of Ground Floor, Main Block.", "type": "walk", "estimatedTime": 1 },
+      { "location": "Ground Floor Corridor", "instruction": "Walk straight through the main corridor past OPD rooms.", "type": "walk", "estimatedTime": 2 },
+      { "location": "Hospital Pharmacy - Counter PH1", "instruction": "Pharmacy counters PH1 and PH2 are open 24/7.", "type": "destination", "estimatedTime": 0 }
+    ],
+    "totalWalkTime": 3,
+    "accessibilityNotes": "Ground floor. Fully accessible."
+  },
+  "registration_to_billing": {
+    "from": "registration",
+    "to": "billing",
+    "steps": [
+      { "location": "Registration Area", "instruction": "Billing counters are adjacent to Registration on Ground Floor.", "type": "walk", "estimatedTime": 1 },
+      { "location": "Billing & Accounts - Counter B1", "instruction": "Report at Billing Counter B1 for bill payment or insurance queries.", "type": "destination", "estimatedTime": 0 }
+    ],
+    "totalWalkTime": 1,
+    "accessibilityNotes": "Ground floor. Fully accessible."
+  },
+  "main_entrance_to_emergency": {
+    "from": "main_entrance",
+    "to": "emergency",
+    "steps": [
+      { "location": "Main Entrance", "instruction": "⚠️ EMERGENCY: Do NOT go to registration. Turn LEFT immediately.", "type": "emergency", "estimatedTime": 0 },
+      { "location": "Emergency Entrance", "instruction": "Emergency Department is at the left wing of Ground Floor. Follow RED signs.", "type": "walk", "estimatedTime": 1 },
+      { "location": "Emergency Reception", "instruction": "Alert the emergency staff immediately. State your symptoms clearly.", "type": "destination", "estimatedTime": 0 }
+    ],
+    "totalWalkTime": 1,
+    "accessibilityNotes": "Emergency entrance has ambulance bay, stretcher access, wheelchair ramp."
+  }
+}

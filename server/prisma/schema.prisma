@@ -1,0 +1,376 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model appointments {
+  id             String            @id
+  patientId      String
+  patientName    String
+  phone          String
+  email          String
+  problem        String
+  department     String
+  departmentName String
+  doctorId       String
+  doctorName     String
+  date           String
+  displayDate    String
+  timeSlot       String
+  time           String
+  type           String            @default("Outpatient Consultation")
+  status         AppointmentStatus @default(Confirmed)
+  floor          Int
+  room           String
+  counter        String
+  tokenNumber    Int
+  estimatedDelay Int               @default(0)
+  notes          String?
+  createdAt      DateTime          @default(now())
+  departments    departments       @relation(fields: [department], references: [id])
+  doctors        doctors           @relation(fields: [doctorId], references: [id])
+  queue_entries  queue_entries?
+
+  @@unique([doctorId, date, timeSlot])
+  @@index([doctorId, date])
+  @@index([patientId])
+}
+
+model audit_logs {
+  id        String   @id
+  userId    String
+  userName  String
+  userRole  String
+  action    String
+  patientId String
+  details   String
+  timestamp DateTime @default(now())
+  patients  patients @relation(fields: [patientId], references: [patientId], onDelete: Cascade)
+
+  @@index([patientId])
+  @@index([timestamp])
+  @@index([userId])
+}
+
+model departments {
+  id                    String              @id
+  name                  String
+  shortName             String
+  floor                 Int
+  building              String
+  wing                  String
+  room                  String
+  counter               String
+  description           String
+  hours                 Json
+  openingTime           String
+  closingTime           String
+  weekendOpeningTime    String?
+  weekendClosingTime    String?
+  is24x7                Boolean             @default(false)
+  phone                 String?
+  services              String[]
+  appointmentRequired   Boolean             @default(true)
+  emergencyAvailable    Boolean             @default(false)
+  accessibilityFeatures String[]
+  nearestElevator       String
+  nearestStairs         String
+  walkFromMain          String
+  color                 String
+  appointments          appointments[]
+  doctors               doctors[]
+  hospital_services     hospital_services[]
+  queue_entries         queue_entries[]
+}
+
+model doctor_availability {
+  doctorId               String           @id
+  doctorName             String
+  departmentId           String
+  departmentName         String
+  roomNumber             String
+  floor                  Int
+  status                 DoctorDutyStatus @default(AVAILABLE)
+  currentQueueEntryId    String?
+  currentTokenNumber     String?
+  currentPatientName     String?
+  avgConsultationMinutes Int              @default(12)
+  updatedAt              DateTime
+  doctors                doctors          @relation(fields: [doctorId], references: [id], onDelete: Cascade)
+}
+
+model doctors {
+  id                  String               @id
+  name                String
+  title               String
+  department          String
+  specialization      String
+  qualifications      String
+  experience          Int
+  floor               Int
+  room                String
+  availableDays       String[]
+  slots               String[]
+  consultationFee     Int
+  rating              Float                @default(5.0)
+  totalPatients       Int                  @default(0)
+  profileImage        String?
+  appointments        appointments[]
+  doctor_availability doctor_availability?
+  departments         departments          @relation(fields: [department], references: [id])
+  medical_reports     medical_reports[]
+  queue_entries       queue_entries[]
+  users               users[]
+
+  @@index([department])
+}
+
+model hospital_services {
+  id                  String      @id
+  name                String
+  aliases             String[]
+  category            String
+  department          String
+  floor               Int
+  building            String
+  room                String
+  counter             String
+  hours               String
+  appointmentRequired Boolean     @default(false)
+  walkIn              Boolean     @default(true)
+  estimatedWaitTime   Int
+  estimatedTestTime   Int
+  resultsIn           String
+  requiredDocuments   String[]
+  optionalDocuments   String[]
+  preparation         String
+  cost                String
+  description         String
+  departments         departments @relation(fields: [department], references: [id])
+}
+
+model medical_reports {
+  id                String    @id
+  patientId         String
+  patientName       String
+  patientAge        Int?
+  patientGender     String?
+  doctorId          String
+  doctorName        String
+  doctorDepartment  String?
+  fileName          String
+  fileType          String
+  fileSize          String
+  fileDataUrl       String
+  reportType        String
+  reportDate        String
+  uploadTimestamp   DateTime  @default(now())
+  sharedTimestamp   DateTime  @default(now())
+  status            String    @default("new")
+  consentGiven      Boolean   @default(false)
+  aiSummary         Json?
+  viewedAt          DateTime?
+  reviewedAt        DateTime?
+  reviewedBy        String?
+  doctorResponse    String?
+  responseTimestamp DateTime?
+  recommendations   String?
+  storagePath       String?
+  doctors           doctors   @relation(fields: [doctorId], references: [id])
+  patients          patients  @relation(fields: [patientId], references: [patientId], onDelete: Cascade)
+
+  @@index([doctorId])
+  @@index([patientId])
+}
+
+model navigation_routes {
+  id        String   @id
+  from      String
+  to        String
+  steps     Json
+  createdAt DateTime @default(now())
+}
+
+model patient_journeys {
+  patientId        String   @id
+  patientName      String
+  appointmentId    String?
+  doctorName       String?
+  doctorId         String?
+  departmentName   String?
+  departmentId     String?
+  appointmentDate  String?
+  appointmentTime  String?
+  tokenNumber      String?
+  room             String?
+  floor            Int?
+  currentStepIndex Int      @default(0)
+  steps            Json
+  updatedAt        DateTime
+  patients         patients @relation(fields: [patientId], references: [patientId], onDelete: Cascade)
+}
+
+model patients {
+  id                    String            @id
+  patientId             String            @unique
+  legacyPatientId       String?           @unique
+  name                  String
+  dateOfBirth           String
+  age                   Int
+  gender                String
+  phone                 String
+  address               String?
+  bloodGroup            String?
+  allergies             String[]          @default([])
+  existingConditions    String[]          @default([])
+  department            String?
+  status                String            @default("Active")
+  createdAt             DateTime          @default(now())
+  updatedAt             DateTime
+  email                 String?
+  emergencyContactName  String?
+  emergencyContactPhone String?
+  audit_logs            audit_logs[]
+  medical_reports       medical_reports[]
+  patient_journeys      patient_journeys?
+  vitals_records        vitals_records[]
+
+  @@index([legacyPatientId])
+  @@index([patientId])
+}
+
+model queue_entries {
+  id                    String        @id
+  tokenNumber           String
+  tokenSeq              Int
+  patientId             String
+  patientName           String
+  patientAge            Int?
+  patientGender         String?
+  patientPhone          String?
+  appointmentId         String?       @unique
+  doctorId              String
+  doctorName            String
+  departmentId          String
+  departmentName        String
+  roomNumber            String
+  floor                 Int
+  counter               String
+  queueDate             String
+  status                QueueStatus   @default(WAITING)
+  priority              QueuePriority @default(NORMAL)
+  notes                 String?
+  peopleAhead           Int           @default(0)
+  estimatedWaitMinutes  Int           @default(0)
+  checkedInAt           DateTime      @default(now())
+  calledAt              DateTime?
+  consultationStartedAt DateTime?
+  completedAt           DateTime?
+  createdAt             DateTime      @default(now())
+  updatedAt             DateTime
+  appointments          appointments? @relation(fields: [appointmentId], references: [id])
+  departments           departments   @relation(fields: [departmentId], references: [id])
+  doctors               doctors       @relation(fields: [doctorId], references: [id])
+
+  @@unique([departmentId, queueDate, tokenSeq])
+  @@index([doctorId, queueDate, status])
+  @@index([patientId])
+  @@index([queueDate, status])
+}
+
+model queue_status_snapshots {
+  id          String   @id
+  lastUpdated String
+  departments Json
+  services    Json
+  createdAt   DateTime @default(now())
+}
+
+model users {
+  id                 String   @id
+  name               String
+  email              String   @unique
+  username           String   @unique
+  password           String
+  role               UserRole @default(patient)
+  patientId          String?
+  doctorId           String?
+  department         String?
+  room               String?
+  status             String   @default("active")
+  age                Int?
+  gender             String?
+  phone              String?
+  preferred_language String?  @default("en")
+  created_at         DateTime @default(now())
+  updated_at         DateTime
+  doctors            doctors? @relation(fields: [doctorId], references: [id])
+
+  @@index([doctorId])
+  @@index([patientId])
+  @@index([role])
+}
+
+model vitals_records {
+  id                       String   @id
+  patientId                String
+  legacyPatientId          String?
+  height_cm                Float
+  weight_kg                Float
+  bmi                      Float
+  bmi_category             String
+  is_pediatric             Boolean  @default(false)
+  blood_pressure_systolic  Int
+  blood_pressure_diastolic Int
+  heart_rate               Int
+  temperature              Float
+  spo2                     Int
+  recorded_by              String
+  recorded_by_name         String
+  recorded_at              DateTime @default(now())
+  notes                    String?
+  patients                 patients @relation(fields: [patientId], references: [patientId], onDelete: Cascade)
+
+  @@index([legacyPatientId])
+  @@index([patientId])
+}
+
+enum AppointmentStatus {
+  Confirmed
+  Cancelled
+  Completed
+  Pending
+}
+
+enum DoctorDutyStatus {
+  AVAILABLE
+  WITH_PATIENT
+  ON_BREAK
+  OFF_DUTY
+}
+
+enum QueuePriority {
+  NORMAL
+  PRIORITY
+  EMERGENCY
+}
+
+enum QueueStatus {
+  WAITING
+  CALLED
+  IN_CONSULTATION
+  COMPLETED
+  CANCELLED
+  SKIPPED
+  NO_SHOW
+}
+
+enum UserRole {
+  patient
+  doctor
+  admin
+}

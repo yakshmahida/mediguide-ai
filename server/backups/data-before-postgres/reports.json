@@ -1,0 +1,67 @@
+[
+  {
+    "id": "rep_patientA_docA",
+    "patientId": "PATIENT_A",
+    "patientName": "Rahul Sharma",
+    "patientAge": 38,
+    "patientGender": "Male",
+    "doctorId": "dr_suresh_kumar",
+    "doctorName": "Dr. Suresh Kumar",
+    "doctorDepartment": "Orthopedics",
+    "fileName": "Left_Knee_MRI_Report.jpg",
+    "fileType": "image/jpeg",
+    "fileSize": "1.2 MB",
+    "fileDataUrl": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='400' viewBox='0 0 600 400'><rect width='600' height='400' fill='%230F172A'/><circle cx='300' cy='200' r='140' fill='%231E293B' stroke='%2338BDF8' stroke-width='3'/><path d='M230 180 Q300 130 370 180 Q300 240 230 180' fill='%230284C7' opacity='0.7'/><text x='300' y='50' font-family='Arial' font-size='20' font-weight='bold' fill='white' text-anchor='middle'>NovaCare Radiology — Knee MRI Scan</text><text x='300' y='360' font-family='Arial' font-size='14' fill='%2394A3B8' text-anchor='middle'>Patient: Rahul Sharma | ID: PATIENT_A</text></svg>",
+    "reportType": "MRI Scan (Knee Joint)",
+    "reportDate": "Today",
+    "uploadTimestamp": "2026-08-25T14:20:00.000Z",
+    "sharedTimestamp": "2026-08-25T14:22:00.000Z",
+    "status": "new",
+    "consentGiven": true,
+    "aiSummary": {
+      "documentType": "MRI Scan Report — Left Knee Joint",
+      "extractedDate": "25 Aug 2026",
+      "keyFindings": [
+        { "parameter": "Medial Meniscus", "value": "Grade II signal change", "referenceRange": "Intact / Normal", "status": "abnormal", "note": "Posterior horn tear" },
+        { "parameter": "ACL & PCL", "value": "Intact ligaments", "referenceRange": "Intact", "status": "normal" },
+        { "parameter": "Joint Effusion", "value": "Minimal suprapatellar effusion", "referenceRange": "None", "status": "abnormal" }
+      ],
+      "summaryText": "MRI of left knee reveals Grade II signal changes in posterior horn of medial meniscus with minimal effusion. Cruciate ligaments intact.",
+      "hasAbnormalities": true,
+      "disclaimer": "⚠️ AI-Generated Summary: Factual extraction for workflow assistance. Doctor will review original report."
+    }
+  },
+  {
+    "id": "rep_patientB_docB",
+    "patientId": "PATIENT_B",
+    "patientName": "Priya Patel",
+    "patientAge": 29,
+    "patientGender": "Female",
+    "doctorId": "dr_anjali_mehta",
+    "doctorName": "Dr. Anjali Mehta",
+    "doctorDepartment": "Cardiology",
+    "fileName": "Lipid_Profile_Panel_Priya.pdf",
+    "fileType": "application/pdf",
+    "fileSize": "290 KB",
+    "fileDataUrl": "data:application/pdf;base64,JVBERi0xLjQKJcTl8uXrp/Og0MTGCjQgMCBvYmoKPDwgL0xlbmd0aCA1IDAgUiAvRmlsdGVyIC9GbGF0ZURlY29kZSA+PgpzdHJlYW0KeAFjYGBgYWBgYGZgAAIaBgaG/wwMTAyMQAAMDAxAAADfAQUKZW5kc3RyZWFtCmVuZG9iaiA=",
+    "reportType": "Fasting Lipid Profile",
+    "reportDate": "Today",
+    "uploadTimestamp": "2026-08-25T10:15:00.000Z",
+    "sharedTimestamp": "2026-08-25T10:18:00.000Z",
+    "status": "new",
+    "consentGiven": true,
+    "aiSummary": {
+      "documentType": "Comprehensive Fasting Lipid Profile",
+      "extractedDate": "25 Aug 2026",
+      "keyFindings": [
+        { "parameter": "Total Cholesterol", "value": "228 mg/dL", "referenceRange": "< 200 mg/dL", "status": "high" },
+        { "parameter": "HDL (Good) Cholesterol", "value": "54 mg/dL", "referenceRange": "> 50 mg/dL", "status": "normal" },
+        { "parameter": "LDL (Bad) Cholesterol", "value": "148 mg/dL", "referenceRange": "< 100 mg/dL", "status": "high" },
+        { "parameter": "Triglycerides", "value": "165 mg/dL", "referenceRange": "< 150 mg/dL", "status": "high" }
+      ],
+      "summaryText": "Fasting lipid panel demonstrates elevated Total Cholesterol (228 mg/dL) and LDL (148 mg/dL). HDL is optimal.",
+      "hasAbnormalities": true,
+      "disclaimer": "⚠️ AI-Generated Summary: Factual extraction for workflow assistance. Doctor will review original report."
+    }
+  }
+]
